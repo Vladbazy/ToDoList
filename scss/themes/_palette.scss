@@ -1,0 +1,20 @@
+@use '../utils' as u;
+
+$light: (
+  page: #f8fafc,
+  surface: #fff,
+  text: #172331,
+  muted: #475569,
+  line: #cbd5e1,
+  accent: #205b42,
+  accent-hover: #184631,
+  on-accent: #fff,
+  hover: #eef5f0,
+  focus: #205b42,
+  backdrop: rgb(15 23 42 / .55),
+);
+
+:root {
+  color-scheme: light;
+  @include u.custom-properties($light);
+}

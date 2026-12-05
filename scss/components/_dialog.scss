@@ -1,0 +1,39 @@
+@use '../utils' as u;
+
+.task-dialog {
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: u.$corner;
+  background: var(--surface);
+  color: var(--text);
+
+  @include u.wide {
+    padding: 1.5rem;
+  }
+
+  &::backdrop {
+    background: var(--backdrop);
+  }
+
+  &__heading {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  &__form {
+    display: grid;
+    gap: 1rem;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    gap: .5rem;
+  }
+}
