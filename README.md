@@ -42,6 +42,6 @@ Lighthouse 13.9.0 в режиме **Accessibility Snapshot**, Chrome 159, лок
 
 ## Публикация на GitHub Pages
 
-В репозитории выберите **Settings → Pages → Build and deployment → Source → GitHub Actions**. Если окружение `github-pages` ограничивает ветки деплоя, добавьте `lab-6` в список разрешённых веток в **Settings → Environments → github-pages**.
+[Открыть опубликованное приложение](https://vladbazy.github.io/ToDoList/)
 
-При push в `lab-6` workflow `Deploy Lab 6 to GitHub Pages` устанавливает зависимости через `npm ci`, собирает проект и публикует содержимое `dist/`. В сборке Vite использует публичный путь `/ToDoList/`. После успешного запуска откройте URL из задания `deploy`, проверьте загрузку стилей и работу списка, затем добавьте проверенную ссылку в этот раздел.
+При отправке изменений в `lab-6` GitHub Actions устанавливает зависимости через `npm ci`, запускает `npm run build` и публикует содержимое `dist/` на GitHub Pages.
