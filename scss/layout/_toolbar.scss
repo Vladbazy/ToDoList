@@ -1,0 +1,17 @@
+@use '../utils' as u;
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: u.$gap;
+
+  @include u.wide {
+    flex-direction: row;
+    align-items: end;
+  }
+
+  &__search {
+    flex: 1;
+    min-width: 0;
+  }
+}

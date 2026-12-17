@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="dist/css/main.css">
+  <script src="js/theme.js" defer></script>
+  <script src="js/tasks.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1 class="app__title">Список задач</h1>
+      <button class="button button--small" type="button" data-theme-toggle aria-pressed="false">Тёмная тема</button>
+    </header>
+
+    <div class="toolbar">
+      <div class="toolbar__search">
+        <label class="field-label" for="task-search">Поиск по названию</label>
+        <input class="field" id="task-search" data-search type="search" placeholder="Поиск задач">
+      </div>
+      <button class="button button--primary" type="button" data-add>Добавить задачу</button>
+    </div>
+
+    <p class="app__empty" data-empty role="status">Задач пока нет.</p>
+    <ul class="task-list" data-task-list role="list"></ul>
+  </main>
+
+  <dialog class="task-dialog" data-dialog aria-labelledby="dialog-title">
+    <h2 class="task-dialog__heading" id="dialog-title" data-dialog-heading>Добавить задачу</h2>
+    <form class="task-dialog__form" data-task-form>
+      <div>
+        <label class="field-label" for="task-title">Название задачи</label>
+        <input class="field" id="task-title" data-task-title type="text" required autofocus>
+      </div>
+      <div class="task-dialog__actions">
+        <button class="button" type="button" data-dialog-close>Отмена</button>
+        <button class="button button--primary" type="submit">Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <template data-task-template>
+    <li class="task" data-task>
+      <div class="task__main">
+        <input class="task__checkbox" data-task-toggle type="checkbox">
+        <label class="task__title" data-task-label></label>
+      </div>
+      <div class="task__actions">
+        <button class="button button--small" type="button" data-task-edit>Редактировать</button>
+        <button class="button button--small" type="button" data-task-remove>Удалить</button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

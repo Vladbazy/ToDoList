@@ -1,0 +1,56 @@
+@use '../utils' as u;
+
+.field-label {
+  display: block;
+  margin-bottom: .35rem;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.field {
+  display: block;
+  width: 100%;
+  min-height: 2.875rem;
+  padding: .625rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: u.$corner;
+  background: var(--surface);
+  color: var(--text);
+
+  &::placeholder {
+    opacity: 1;
+    color: var(--muted);
+  }
+}
+
+.button {
+  min-height: 2.875rem;
+  padding: .625rem .875rem;
+  border: 1px solid var(--line);
+  border-radius: u.$corner;
+  background: var(--surface);
+  color: var(--accent);
+  font-size: .9375rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--hover);
+  }
+
+  &--primary {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+
+    &:hover {
+      background: var(--accent-hover);
+    }
+  }
+
+  &--small {
+    min-height: 2rem;
+    padding: .25rem .625rem;
+    font-size: .875rem;
+  }
+}

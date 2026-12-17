@@ -1,0 +1,13 @@
+@use 'tokens';
+
+@mixin wide {
+  @media (min-width: tokens.$wide) {
+    @content;
+  }
+}
+
+@mixin custom-properties($palette) {
+  @each $key, $value in $palette {
+    --#{$key}: #{$value};
+  }
+}
