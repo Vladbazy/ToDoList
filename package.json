@@ -1,12 +1,22 @@
 {
-  "name": "vladbazy-todo-tailwind",
+  "name": "vladbazy-todo-vue",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
   "scripts": {
-    "tailwind:dev": "tailwindcss -i src/input.css -o dist/css/main.css --watch",
-    "build": "tailwindcss -i src/input.css -o dist/css/main.css --minify"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.0"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "tailwindcss": "^4.3.5"
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.0.0"
   }
 }
